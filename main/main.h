@@ -15,6 +15,9 @@
 #include "esp_system.h"
 
 #include "mqtt_client.h"
+#include "nvs_flash.h"
+#include "esp_netif.h"
+#include "esp_event.h"
 
 #include "user_task.h"
 
